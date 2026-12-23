@@ -16,7 +16,7 @@ export default function Footer() {
               HEPA/carbon filter directories, and room-sizing guides.
             </p>
             <p className="mt-4 text-xs text-teal-200/70">
-              Operated by {LEGAL_OWNER.name} ({LEGAL_OWNER.location}) · {LEGAL_OWNER.email}
+              {LEGAL_OWNER.location} · {LEGAL_OWNER.email}
             </p>
           </div>
 
@@ -81,6 +81,11 @@ export default function Footer() {
                 </Link>
               </li>
               <li>
+                <Link href="/carlos-eden-lingan-borja/" className="hover:text-white hover:underline">
+                  About the Owner
+                </Link>
+              </li>
+              <li>
                 <Link href="/contact/" className="hover:text-white hover:underline">
                   Contact
                 </Link>
@@ -91,7 +96,14 @@ export default function Footer() {
 
         <div className="mt-10 flex flex-col items-start justify-between gap-3 border-t border-white/10 pt-6 text-xs text-teal-200/70 sm:flex-row sm:items-center">
           <p>
-            © {new Date().getFullYear()} {SITE_DOMAIN}. Owned by {LEGAL_OWNER.name}.
+            © {new Date().getFullYear()} {SITE_DOMAIN}. This website is owned by{" "}
+            <Link
+              href="/carlos-eden-lingan-borja/"
+              className="font-semibold text-white underline decoration-teal-300/70 underline-offset-2 hover:text-teal-200"
+            >
+              CARLOS EDEN LINGAN BORJA
+            </Link>
+            .
           </p>
           <p>
             As an Amazon Associate, {SITE_DOMAIN} earns from qualifying purchases.
